@@ -4,20 +4,16 @@ import skillCategoriesData from '../data/skills.json';
 // Fallback in case JSON is empty or fails to load
 const defaultCategories = [
   {
-    title: "Languages & Frameworks",
-    skills: ["C#", "Python", "MonoGame", ".NET", "React", "TypeScript", "Node.js", "Go"]
+    title: "Languages",
+    skills: ["Python", "C#"]
   },
   {
-    title: "Game Engines & 3D",
-    skills: ["Unity", "Autodesk Maya", "Machinations"]
+    title: "Game Dev & 3D",
+    skills: ["Unity", "MonoGame", "Autodesk Maya"]
   },
   {
-    title: "Data & Automation",
-    skills: ["n8n", "Pandas", "Backtrader", "yfinance"]
-  },
-  {
-    title: "Systems & DevOps",
-    skills: ["Linux", "Bash", "GitHub Actions"]
+    title: "Automation & Systems",
+    skills: ["GitHub Actions", "n8n", "Git", "Linux"]
   }
 ];
 
