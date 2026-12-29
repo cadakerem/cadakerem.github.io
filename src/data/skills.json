@@ -1,22 +1,12 @@
 [
   {
-    "title": "Languages",
+    "title": "Tech Stack & Tools",
     "skills": [
       "Python",
-      "C#"
-    ]
-  },
-  {
-    "title": "Game Dev & 3D",
-    "skills": [
+      "C#",
       "Unity",
       "MonoGame",
-      "Autodesk Maya"
-    ]
-  },
-  {
-    "title": "Automation & Systems",
-    "skills": [
+      "Autodesk Maya",
       "GitHub Actions",
       "n8n",
       "Git",

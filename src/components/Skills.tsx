@@ -4,16 +4,8 @@ import skillCategoriesData from '../data/skills.json';
 // Fallback in case JSON is empty or fails to load
 const defaultCategories = [
   {
-    title: "Languages",
-    skills: ["Python", "C#"]
-  },
-  {
-    title: "Game Dev & 3D",
-    skills: ["Unity", "MonoGame", "Autodesk Maya"]
-  },
-  {
-    title: "Automation & Systems",
-    skills: ["GitHub Actions", "n8n", "Git", "Linux"]
+    title: "Tech Stack & Tools",
+    skills: ["Python", "C#", "Unity", "MonoGame", "Autodesk Maya", "GitHub Actions", "n8n", "Git", "Linux"]
   }
 ];
 
@@ -32,7 +24,9 @@ export default function Skills() {
             viewport={{ once: true }}
             transition={{ duration: 0.5, delay: idx * 0.1 }}
           >
-            <h3 className="text-xl font-semibold mb-4 text-blue-400">{category.title}</h3>
+            {skillCategories.length > 1 && (
+              <h3 className="text-xl font-semibold mb-4 text-blue-400">{category.title}</h3>
+            )}
             <div className="flex flex-wrap justify-center gap-3">
               {category.skills.map((skill: string) => (
                 <div key={skill} className="bg-slate-900/50 backdrop-blur-sm px-4 py-2 rounded-lg border border-slate-700/50 text-slate-300 font-medium hover:border-emerald-400/50 hover:text-emerald-300 transition-colors cursor-default">
