@@ -1,15 +1,29 @@
 [
   {
-    "title": "Tech Stack & Tools",
+    "title": "Languages & Web",
     "skills": [
       "Python",
+      "TypeScript",
       "C#",
-      "n8n",
-      "GitHub Actions",
-      "Git",
+      "React",
+      "Node.js"
+    ]
+  },
+  {
+    "title": "Game Dev & 3D",
+    "skills": [
       "Unity",
       "MonoGame",
       "Autodesk Maya"
+    ]
+  },
+  {
+    "title": "Automation & Systems",
+    "skills": [
+      "GitHub Actions",
+      "n8n",
+      "Git",
+      "Linux"
     ]
   }
 ]

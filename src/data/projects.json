@@ -1,5 +1,98 @@
 [
   {
+    "id": 1303441435,
+    "title": "tlou-simulation",
+    "description": "A Python simulation of The Last of Us's survival/crafting loop, translated from a Machinations.io system design — models resource scarcity and combat pressure across three player skill profiles.",
+    "tech": [
+      "Python",
+      "game-design",
+      "game-development",
+      "game-mechanics",
+      "machinations",
+      "python",
+      "resource-management",
+      "simulation"
+    ],
+    "github": "https://github.com/cadakerem/tlou-simulation",
+    "link": "https://my.machinations.io/d/tlou-survival-loop-simulation/7a7ce51a522611f190390abc5ce0dcc9",
+    "updated_at": "2026-12-28T23:29:41Z"
+  },
+  {
+    "id": 1217472272,
+    "title": "coffin-clash",
+    "description": "A 2-player local combat game built with MonoGame/C# — push a central coffin toward your opponent's tower with arrow fire, then survive escalating skeleton waves between rounds.",
+    "tech": [
+      "C#",
+      "2d-game",
+      "action-game",
+      "csharp",
+      "game-development",
+      "indiedev",
+      "local-multiplayer",
+      "monogame"
+    ],
+    "github": "https://github.com/cadakerem/coffin-clash",
+    "link": "https://github.com/cadakerem/coffin-clash",
+    "updated_at": "2026-12-28T23:29:40Z"
+  },
+  {
+    "id": 1476745817,
+    "title": "agx-cli",
+    "description": "Open-source multi-provider autonomous CLI coding agent with smart intent routing (Groq, Gemini, OpenRouter, Nvidia NIM), visual diff previews, and Telegram remote bridge.",
+    "tech": [
+      "Python",
+      "ai-agent",
+      "cli",
+      "developer-tools",
+      "gemini",
+      "groq",
+      "llm",
+      "python",
+      "telegram-bot"
+    ],
+    "github": "https://github.com/cadakerem/agx-cli",
+    "link": "https://github.com/cadakerem/agx-cli",
+    "updated_at": "2026-12-28T23:29:39Z"
+  },
+  {
+    "id": 1506091980,
+    "title": "fast-computer-use-mcp",
+    "description": "Fast, zero-dependency local desktop GUI automation MCP server for Windows 10/11 and Linux (Wayland & X11) with UI Automation / AT-SPI2, Unicode typing, action batching, and smart screenshots.",
+    "tech": [
+      "Python",
+      "antigravity",
+      "at-spi2",
+      "computer-use",
+      "gui-automation",
+      "linux",
+      "mcp",
+      "ui-automation",
+      "wayland",
+      "windows",
+      "x11"
+    ],
+    "github": "https://github.com/cadakerem/fast-computer-use-mcp",
+    "link": "https://github.com/cadakerem/fast-computer-use-mcp",
+    "updated_at": "2026-12-28T23:29:37Z"
+  },
+  {
+    "id": 1336067491,
+    "title": "agentic-vault",
+    "description": "The ultimate Obsidian plugin to automate Git sync, manage AI system prompts, and enable Issue-Driven Development directly from your vault.",
+    "tech": [
+      "TypeScript",
+      "ai",
+      "git-automation",
+      "issue-driven-development",
+      "obsidian",
+      "obsidian-plugin",
+      "productivity"
+    ],
+    "github": "https://github.com/cadakerem/agentic-vault",
+    "link": "https://community.obsidian.md/plugins/agentic-vault",
+    "updated_at": "2026-12-28T18:44:02Z"
+  },
+  {
     "id": 1372279659,
     "title": "tetherpad",
     "description": "Zero-lag universal gamepad bridge (PS4/PS5/Xbox) over USB via ADB and invisible Android background app.",
@@ -19,7 +112,7 @@
     ],
     "github": "https://github.com/cadakerem/tetherpad",
     "link": "https://github.com/cadakerem/tetherpad",
-    "updated_at": "2026-10-12T05:28:52Z"
+    "updated_at": "2026-11-10T01:05:19Z"
   },
   {
     "id": 1342919843,
@@ -37,45 +130,45 @@
     ],
     "github": "https://github.com/cadakerem/reviewforge",
     "link": "https://github.com/cadakerem/reviewforge",
-    "updated_at": "2026-10-11T13:28:32Z"
+    "updated_at": "2026-10-21T00:13:20Z"
   },
   {
-    "id": 1336067491,
-    "title": "agentic-vault",
-    "description": "The ultimate Obsidian plugin to automate Git sync, manage AI system prompts, and enable Issue-Driven Development directly from your vault.",
-    "tech": [
-      "TypeScript",
-      "ai",
-      "git-automation",
-      "issue-driven-development",
-      "obsidian",
-      "obsidian-plugin",
-      "productivity"
-    ],
-    "github": "https://github.com/cadakerem/agentic-vault",
-    "link": "https://community.obsidian.md/plugins/agentic-vault",
-    "updated_at": "2026-10-04T22:28:03Z"
-  },
-  {
-    "id": 1364180799,
-    "title": "llm-proxy-cli",
-    "description": "A lightweight, fault-tolerant CLI tool for delegating LLM tasks to expert models across multiple providers (Nvidia, Groq, OpenAI, Anthropic, Gemini).",
+    "id": 1358126774,
+    "title": "amnesic-shell",
+    "description": "Anonymous, keyless terminal AI agent. Tor-integrated, zero footprint. Works on Linux and Windows. 100% API key free (powered by tgpt).",
     "tech": [
       "Python",
-      "ai",
-      "ai-agents",
-      "antigravity-skill",
-      "claude-code",
-      "dev-tools",
-      "groq",
+      "ai-agent",
+      "anonymous",
+      "kali-linux",
+      "linux",
       "llm",
-      "llm-proxy",
-      "openai",
-      "proxy"
+      "opsec",
+      "privacy",
+      "python",
+      "terminal"
     ],
-    "github": "https://github.com/cadakerem/llm-proxy-cli",
-    "link": "https://github.com/cadakerem/llm-proxy-cli",
-    "updated_at": "2026-10-01T22:12:29Z"
+    "github": "https://github.com/cadakerem/amnesic-shell",
+    "link": "https://github.com/cadakerem/amnesic-shell",
+    "updated_at": "2026-10-21T00:13:20Z"
+  },
+  {
+    "id": 1333248724,
+    "title": "sprite-packer-web",
+    "description": "A modern 100 percent client-side Sprite Sheet packing tool built with React and MaxRects algorithm. Generates atlases and JSON metadata for Game Dev.",
+    "tech": [
+      "TypeScript",
+      "gamedev",
+      "html5-canvas",
+      "maxrects",
+      "monogame",
+      "react",
+      "sprite-packer",
+      "vite"
+    ],
+    "github": "https://github.com/cadakerem/sprite-packer-web",
+    "link": "https://cadakerem.github.io/sprite-packer-web/",
+    "updated_at": "2026-10-21T00:13:20Z"
   },
   {
     "id": 1330119028,
@@ -97,61 +190,6 @@
     ],
     "github": "https://github.com/cadakerem/portfolio-ai",
     "link": "https://github.com/cadakerem/portfolio-ai",
-    "updated_at": "2026-10-01T02:09:07Z"
-  },
-  {
-    "id": 1333248724,
-    "title": "sprite-packer-web",
-    "description": "A modern 100 percent client-side Sprite Sheet packing tool built with React and MaxRects algorithm. Generates atlases and JSON metadata for Game Dev.",
-    "tech": [
-      "TypeScript",
-      "gamedev",
-      "html5-canvas",
-      "maxrects",
-      "monogame",
-      "react",
-      "sprite-packer",
-      "vite"
-    ],
-    "github": "https://github.com/cadakerem/sprite-packer-web",
-    "link": "https://cadakerem.github.io/sprite-packer-web/",
-    "updated_at": "2026-10-01T01:13:32Z"
-  },
-  {
-    "id": 1358126774,
-    "title": "amnesic-shell",
-    "description": "Anonymous, keyless terminal AI agent. Tor-integrated, zero footprint. Works on Linux and Windows. 100% API key free (powered by tgpt).",
-    "tech": [
-      "Python",
-      "ai-agent",
-      "anonymous",
-      "kali-linux",
-      "linux",
-      "llm",
-      "opsec",
-      "privacy",
-      "python",
-      "terminal"
-    ],
-    "github": "https://github.com/cadakerem/amnesic-shell",
-    "link": "https://github.com/cadakerem/amnesic-shell",
-    "updated_at": "2026-10-01T01:13:03Z"
-  },
-  {
-    "id": 1360496269,
-    "title": "amnesic-ghost-framework",
-    "description": "A privacy-focused Kali Linux Live environment designed to minimize persistent local artifacts, isolate sensitive data, and route network traffic securely through Tor.",
-    "tech": [
-      "Shell",
-      "anonymity",
-      "kali-linux",
-      "privacy",
-      "security",
-      "tor",
-      "veracrypt"
-    ],
-    "github": "https://github.com/cadakerem/amnesic-ghost-framework",
-    "link": "https://github.com/cadakerem/amnesic-ghost-framework",
-    "updated_at": "2026-10-01T01:13:00Z"
+    "updated_at": "2026-10-14T13:01:12Z"
   }
 ]

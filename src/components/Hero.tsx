@@ -28,7 +28,7 @@ export default function Hero() {
           Kerem Barbaros Karnabat
         </h1>
         <h2 className="text-lg md:text-2xl text-slate-400 mb-8 max-w-3xl mx-auto font-light tracking-wide md:whitespace-nowrap">
-          Software Developer | Digital Game Design | Workflow Automation
+          Software Developer | AI Tooling & Automation | Digital Game Design
         </h2>
 
         <div className="flex gap-6 justify-center mb-8">
@@ -37,7 +37,7 @@ export default function Hero() {
             target="_blank"
             rel="noreferrer"
             className="text-slate-400 hover:text-white transition-colors"
-            aria-label="GitHub profili"
+            aria-label="GitHub profile"
           >
             <FaGithub size={28} />
           </a>
@@ -46,14 +46,14 @@ export default function Hero() {
             target="_blank"
             rel="noreferrer"
             className="text-slate-400 hover:text-blue-400 transition-colors"
-            aria-label="LinkedIn profili"
+            aria-label="LinkedIn profile"
           >
             <FaLinkedin size={28} />
           </a>
           <a
             href="mailto:kbarbaros@hotmail.com"
             className="text-slate-400 hover:text-red-400 transition-colors"
-            aria-label="E-posta gÃ¶nder"
+            aria-label="Send email"
           >
             <FaEnvelope size={28} />
           </a>

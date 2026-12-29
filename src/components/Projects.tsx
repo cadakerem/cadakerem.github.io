@@ -77,7 +77,7 @@ export default function Projects() {
                       target="_blank"
                       rel="noreferrer"
                       className="text-emerald-400 hover:text-emerald-300 transition-colors"
-                      aria-label={`${project.title} canlıı demo`}
+                      aria-label={`${project.title} live demo`}
                     >
                       <FaExternalLinkAlt size={16} />
                     </a>
@@ -87,7 +87,7 @@ export default function Projects() {
                     target="_blank"
                     rel="noreferrer"
                     className="text-slate-400 hover:text-white transition-colors"
-                    aria-label={`${project.title} GitHub reposu`}
+                    aria-label={`${project.title} GitHub repository`}
                   >
                     <FaGithub size={20} />
                   </a>
@@ -95,7 +95,7 @@ export default function Projects() {
               </div>
               <p className="text-slate-400 mb-6 flex-grow">{project.description}</p>
               <div className="flex flex-wrap gap-2 mt-auto">
-                {project.tags.map((tag: string) => (
+                {project.tags.slice(0, 6).map((tag: string) => (
                   <span key={tag} className="text-xs px-2 py-1 bg-slate-700/60 text-slate-300 rounded-md">
                     {tag}
                   </span>

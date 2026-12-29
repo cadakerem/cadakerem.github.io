@@ -13,10 +13,10 @@ export default function About() {
         <h2 className="text-3xl font-bold mb-8 inline-block border-b-2 border-emerald-500/50 pb-2">About Me</h2>
         <div className="space-y-6 text-lg text-slate-300 leading-relaxed">
           <p>
-            Hi! I'm a software developer with a background in <strong>Computer Programming</strong>, currently studying <strong>Digital Game Design</strong>. I focus on building tools, pipelines, and automations that remove friction from software and game development workflows.
+            Hi! I'm a software developer with a background in <strong>Computer Programming</strong>, currently studying <strong>Digital Game Design</strong>. I focus on building AI-assisted developer tools, automation pipelines, and game systems that remove friction from everyday development.
           </p>
           <p>
-            Whether it's automating repetitive asset tasks for games, building CLI utilities, or setting up workflow automations, I enjoy solving practical development bottlenecks. I care about writing tools that actually get used and make day-to-day development simpler.
+            From local MCP servers, CLI coding agents, and Obsidian plugins to sprite packers, USB gamepad bridges, and 2D games, I enjoy turning practical bottlenecks into fast, lightweight tools that actually get used.
           </p>
         </div>
       </motion.div>
